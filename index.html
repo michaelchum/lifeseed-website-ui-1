@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Life Seed — AI-Powered Dental Practice Solutions</title>
+  <meta name="description" content="Life Seed leverages advanced AI to help dental practices innovate, automate, and enhance their services. Insurance billing, patient billing, AI treatment estimation, and more.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#" class="nav__logo">
+        <span class="logo-icon">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+            <circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="2"/>
+            <path d="M16 6C16 6 10 12 10 18C10 21.3 12.7 24 16 24C19.3 24 22 21.3 22 18C22 12 16 6 16 6Z" fill="currentColor" opacity="0.2" stroke="currentColor" stroke-width="1.5"/>
+            <line x1="16" y1="14" x2="16" y2="22" stroke="currentColor" stroke-width="1.5"/>
+            <line x1="13" y1="17" x2="16" y2="14" stroke="currentColor" stroke-width="1.5"/>
+            <line x1="19" y1="17" x2="16" y2="14" stroke="currentColor" stroke-width="1.5"/>
+          </svg>
+        </span>
+        <span class="logo-text">Life Seed</span>
+      </a>
+
+      <div class="nav__menu" id="nav-menu">
+        <ul class="nav__list">
+          <li class="nav__item"><a href="#about" class="nav__link">About</a></li>
+          <li class="nav__item nav__item--dropdown">
+            <a href="#services" class="nav__link">Services <svg width="12" height="12" viewBox="0 0 12 12"><polyline points="2,4 6,8 10,4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+            <ul class="dropdown">
+              <li><a href="#services" class="dropdown__link">AI Treatment Estimator</a></li>
+              <li><a href="#services" class="dropdown__link">Insurance Verification</a></li>
+              <li><a href="#services" class="dropdown__link">Insurance Billing</a></li>
+              <li><a href="#services" class="dropdown__link">Patient Billing</a></li>
+            </ul>
+          </li>
+          <li class="nav__item"><a href="#case-studies" class="nav__link">Case Studies</a></li>
+          <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
+        </ul>
+      </div>
+
+      <a href="#contact" class="btn btn--primary nav__cta">Free Consultation</a>
+
+      <button class="nav__toggle" id="nav-toggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="hero">
+    <div class="hero__bg">
+      <div class="hero__gradient"></div>
+      <div class="hero__grid-pattern"></div>
+    </div>
+    <div class="container hero__container">
+      <div class="hero__content" data-animate="fade-up">
+        <span class="hero__badge">AI-Powered Dental Solutions</span>
+        <h1 class="hero__title">
+          Innovate Your Dental Practice with
+          <span class="gradient-text">Intelligent Automation</span>
+        </h1>
+        <p class="hero__description">
+          We leverage advanced AI to help dental practices innovate, automate, and enhance their services — encouraging new wisdom and thinking to create experiences that do well by doing good.
+        </p>
+        <div class="hero__actions">
+          <a href="#contact" class="btn btn--primary btn--lg">
+            Free Consultation
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4 10h12m0 0l-4-4m4 4l-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a href="#services" class="btn btn--ghost btn--lg">
+            Explore Services
+          </a>
+        </div>
+      </div>
+      <div class="hero__visual" data-animate="fade-up" data-delay="200">
+        <div class="hero__cards">
+          <div class="hero__card hero__card--1">
+            <div class="hero__card-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <span class="hero__card-label">AI Treatment Estimator</span>
+            <span class="hero__card-stat">Real-time Accuracy</span>
+          </div>
+          <div class="hero__card hero__card--2">
+            <div class="hero__card-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <span class="hero__card-label">Insurance Verification</span>
+            <span class="hero__card-stat">Daily Automated Checks</span>
+          </div>
+          <div class="hero__card hero__card--3">
+            <div class="hero__card-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <span class="hero__card-label">Revenue Growth</span>
+            <span class="hero__card-stat">Up to 48% increase</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero__scroll-indicator">
+      <span>Scroll to explore</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===================== LOGOS / TRUST BAR ===================== -->
+  <section class="trust-bar" data-animate="fade-up">
+    <div class="container">
+      <p class="trust-bar__label">Trusted by dental practices nationwide</p>
+      <div class="trust-bar__items">
+        <div class="trust-bar__item">
+          <span class="trust-bar__number" data-count="40">0</span><span class="trust-bar__suffix">%</span>
+          <span class="trust-bar__desc">Revenue Growth</span>
+        </div>
+        <div class="trust-bar__divider"></div>
+        <div class="trust-bar__item">
+          <span class="trust-bar__number" data-count="50">0</span><span class="trust-bar__suffix">%+</span>
+          <span class="trust-bar__desc">AR Reduction</span>
+        </div>
+        <div class="trust-bar__divider"></div>
+        <div class="trust-bar__item">
+          <span class="trust-bar__number" data-count="48">0</span><span class="trust-bar__suffix">hrs</span>
+          <span class="trust-bar__desc">Appeal Turnaround</span>
+        </div>
+        <div class="trust-bar__divider"></div>
+        <div class="trust-bar__item">
+          <span class="trust-bar__number" data-count="100">0</span><span class="trust-bar__suffix">%</span>
+          <span class="trust-bar__desc">Schedule Capacity</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about__grid">
+        <div class="about__content" data-animate="fade-right">
+          <span class="section__label">About Us</span>
+          <h2 class="section__title">Human-Centered Design Meets Dental Innovation</h2>
+          <p class="about__text">
+            We believe the biggest hindrance of human potential is the lack of faith in building self-efficacy — the self-belief of one's own ability to acquire skills in the face of fears to create a tomorrow that seems impossible today.
+          </p>
+          <p class="about__text">
+            Teams develop through learning and challenges rather than relying solely on existing strengths. Human wisdom — not tools alone — determines positive outcomes.
+          </p>
+          <div class="about__values">
+            <div class="about__value">
+              <div class="about__value-icon">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 2l2.5 5 5.5.8-4 3.9.9 5.5L10 14.8 5.1 17.2l.9-5.5-4-3.9 5.5-.8L10 2z" stroke="currentColor" stroke-width="1.5" fill="currentColor" opacity="0.15"/></svg>
+              </div>
+              <div>
+                <h4>Challenging Tradition</h4>
+                <p>Introducing new perspectives and innovative thinking</p>
+              </div>
+            </div>
+            <div class="about__value">
+              <div class="about__value-icon">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 18a8 8 0 100-16 8 8 0 000 16z" stroke="currentColor" stroke-width="1.5"/><path d="M10 6v4l2.5 2.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </div>
+              <div>
+                <h4>Inspired Impact</h4>
+                <p>Driving outcomes beyond current healthcare systems</p>
+              </div>
+            </div>
+            <div class="about__value">
+              <div class="about__value-icon">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M3 10l4 4 10-10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div>
+                <h4>Leading with Integrity</h4>
+                <p>Confronting difficult issues and stating views candidly</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about__visual" data-animate="fade-left">
+          <div class="about__image-block">
+            <div class="about__pattern"></div>
+            <div class="about__stat-card about__stat-card--1">
+              <span class="about__stat-number">5</span>
+              <span class="about__stat-text">Purpose Principles</span>
+            </div>
+            <div class="about__stat-card about__stat-card--2">
+              <span class="about__stat-number">AI</span>
+              <span class="about__stat-text">Powered Platform</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SERVICES ===================== -->
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="section__header" data-animate="fade-up">
+        <span class="section__label">Our Services</span>
+        <h2 class="section__title">Everything Your Practice Needs to Thrive</h2>
+        <p class="section__subtitle">Life Seed leverages advanced AI to help dental practices innovate, automate, and enhance their services.</p>
+      </div>
+
+      <div class="services__grid">
+        <div class="service-card" data-animate="fade-up" data-delay="0">
+          <div class="service-card__number">01</div>
+          <div class="service-card__icon">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><rect x="4" y="4" width="24" height="24" rx="4" stroke="currentColor" stroke-width="2"/><path d="M10 16h12M10 11h12M10 21h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="service-card__title">Insurance Billing</h3>
+          <p class="service-card__description">Streamline insurance billing with daily verification, AI-driven automation, and real-time reporting. Claims submitted daily with appeals filed within 48 hours.</p>
+          <ul class="service-card__features">
+            <li>Daily eligibility verification</li>
+            <li>AI code &amp; billing verification</li>
+            <li>Next-day payment entries</li>
+            <li>Real-time KPI dashboards</li>
+          </ul>
+          <a href="#contact" class="service-card__link">
+            Learn more
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10m0 0l-3-3m3 3l-3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+
+        <div class="service-card" data-animate="fade-up" data-delay="100">
+          <div class="service-card__number">02</div>
+          <div class="service-card__icon">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="12" r="5" stroke="currentColor" stroke-width="2"/><path d="M6 28c0-5.5 4.5-10 10-10s10 4.5 10 10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M22 10l2 2 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 class="service-card__title">Patient Billing</h3>
+          <p class="service-card__description">Optimize patient billing with automated entry, daily claims submission, and immediate appeals. See a reduction of 50% or more in insurance AR within six months.</p>
+          <ul class="service-card__features">
+            <li>Immediate insurance data entry</li>
+            <li>Daily claims submission</li>
+            <li>48-hour appeal filing</li>
+            <li>Aging claims resolution</li>
+          </ul>
+          <a href="#contact" class="service-card__link">
+            Learn more
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10m0 0l-3-3m3 3l-3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+
+        <div class="service-card" data-animate="fade-up" data-delay="200">
+          <div class="service-card__number">03</div>
+          <div class="service-card__icon">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><path d="M16 4l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1 3-6z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 class="service-card__title">AI Treatment Estimator</h3>
+          <p class="service-card__description">Improve treatment planning with our AI-driven estimator, offering real-time, accurate estimates to enhance patient communication and decision-making.</p>
+          <ul class="service-card__features">
+            <li>Daily automated treatment planning</li>
+            <li>Real-time estimate generation</li>
+            <li>Enhanced patient transparency</li>
+            <li>Integrated with your PMS</li>
+          </ul>
+          <a href="#contact" class="service-card__link">
+            Learn more
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10m0 0l-3-3m3 3l-3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+
+        <div class="service-card" data-animate="fade-up" data-delay="300">
+          <div class="service-card__number">04</div>
+          <div class="service-card__icon">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><rect x="5" y="8" width="22" height="16" rx="3" stroke="currentColor" stroke-width="2"/><path d="M5 13h22" stroke="currentColor" stroke-width="2"/><path d="M10 19h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="service-card__title">AI-Driven Insurance Verification</h3>
+          <p class="service-card__description">Ensure precise insurance verification with daily checks and AI-powered error reduction. Automatic cross-referencing of codes against procedures.</p>
+          <ul class="service-card__features">
+            <li>Daily status &amp; balance checks</li>
+            <li>Deductible analysis</li>
+            <li>Auto PMS updates</li>
+            <li>AI error cross-referencing</li>
+          </ul>
+          <a href="#contact" class="service-card__link">
+            Learn more
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10m0 0l-3-3m3 3l-3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CASE STUDIES ===================== -->
+  <section class="case-studies section" id="case-studies">
+    <div class="container">
+      <div class="section__header" data-animate="fade-up">
+        <span class="section__label">Case Studies</span>
+        <h2 class="section__title">Real Results from Real Practices</h2>
+        <p class="section__subtitle">Dive deeper into how our platform improves your dental practice.</p>
+      </div>
+
+      <div class="cases__grid">
+        <!-- Case 1 -->
+        <div class="case-card" data-animate="fade-up" data-delay="0">
+          <div class="case-card__header">
+            <span class="case-card__badge">Revenue & Productivity</span>
+          </div>
+          <div class="case-card__body">
+            <h3 class="case-card__title">Gentle Dental Care</h3>
+            <div class="case-card__result">
+              <span class="case-card__percent" data-count="40">0</span><span class="case-card__percent-sign">%</span>
+              <span class="case-card__result-label">Growth in Revenue & Productivity</span>
+            </div>
+            <p class="case-card__description">Single-dentist practice increased annual production from $1.5M to $2M by optimizing appointment scheduling and introducing wellness-focused procedures.</p>
+            <div class="case-card__metrics">
+              <div class="case-card__metric">
+                <span class="metric__label">Daily Production</span>
+                <span class="metric__value">$5K → $9K</span>
+              </div>
+              <div class="case-card__metric">
+                <span class="metric__label">Hourly Production</span>
+                <span class="metric__value">$625 → $1,125</span>
+              </div>
+              <div class="case-card__metric">
+                <span class="metric__label">Schedule Capacity</span>
+                <span class="metric__value">90% → 100%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Case 2 -->
+        <div class="case-card" data-animate="fade-up" data-delay="100">
+          <div class="case-card__header">
+            <span class="case-card__badge">Client Growth</span>
+          </div>
+          <div class="case-card__body">
+            <h3 class="case-card__title">DentX</h3>
+            <div class="case-card__result">
+              <span class="case-card__percent" data-count="48">0</span><span class="case-card__percent-sign">%</span>
+              <span class="case-card__result-label">Clientele Growth</span>
+            </div>
+            <p class="case-card__description">Four-day-per-week practice grew annual production from $1.6M to $2.18M through seat-time tracking and data-informed staff training.</p>
+            <div class="case-card__metrics">
+              <div class="case-card__metric">
+                <span class="metric__label">On-time Seating</span>
+                <span class="metric__value">40% → 92%</span>
+              </div>
+              <div class="case-card__metric">
+                <span class="metric__label">Hygiene Reappt.</span>
+                <span class="metric__value">75% → 100%</span>
+              </div>
+              <div class="case-card__metric">
+                <span class="metric__label">Daily Production</span>
+                <span class="metric__value">$8.3K → $9K</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Case 3 -->
+        <div class="case-card" data-animate="fade-up" data-delay="200">
+          <div class="case-card__header">
+            <span class="case-card__badge">Cost Reduction</span>
+          </div>
+          <div class="case-card__body">
+            <h3 class="case-card__title">Lehman Dentistry</h3>
+            <div class="case-card__result">
+              <span class="case-card__percent" data-count="44">0</span><span class="case-card__percent-sign">%</span>
+              <span class="case-card__result-label">Overhead Costs Reduction</span>
+            </div>
+            <p class="case-card__description">Three-dentist practice reduced annual costs by $429K through optimized onboarding, automated collections, and streamlined operations.</p>
+            <div class="case-card__metrics">
+              <div class="case-card__metric">
+                <span class="metric__label">Staff Overhead</span>
+                <span class="metric__value">$410K → $290K</span>
+              </div>
+              <div class="case-card__metric">
+                <span class="metric__label">Account Receivables</span>
+                <span class="metric__value">$85K → $10K</span>
+              </div>
+              <div class="case-card__metric">
+                <span class="metric__label">Recruiting Costs</span>
+                <span class="metric__value">$45K → $10K</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TESTIMONIALS ===================== -->
+  <section class="testimonials section" id="testimonials">
+    <div class="container">
+      <div class="section__header" data-animate="fade-up">
+        <span class="section__label">Testimonials</span>
+        <h2 class="section__title">What Our Clients Say</h2>
+      </div>
+
+      <div class="testimonials__grid">
+        <div class="testimonial-card" data-animate="fade-up" data-delay="0">
+          <div class="testimonial-card__stars">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.5 5.5L18 7.5l-4 4 1 6-5-2.5-5 2.5 1-6-4-4 5.5-1L10 1z"/></svg>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.5 5.5L18 7.5l-4 4 1 6-5-2.5-5 2.5 1-6-4-4 5.5-1L10 1z"/></svg>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.5 5.5L18 7.5l-4 4 1 6-5-2.5-5 2.5 1-6-4-4 5.5-1L10 1z"/></svg>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.5 5.5L18 7.5l-4 4 1 6-5-2.5-5 2.5 1-6-4-4 5.5-1L10 1z"/></svg>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.5 5.5L18 7.5l-4 4 1 6-5-2.5-5 2.5 1-6-4-4 5.5-1L10 1z"/></svg>
+          </div>
+          <blockquote class="testimonial-card__quote">
+            "I like the positive feedback and encouraging comments. Encouraging to see how much I'm contributing to the office. It is very gratifying!"
+          </blockquote>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">K</div>
+            <div>
+              <span class="testimonial-card__name">Kazi</span>
+              <span class="testimonial-card__role">Hygienist</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card" data-animate="fade-up" data-delay="100">
+          <div class="testimonial-card__stars">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.5 5.5L18 7.5l-4 4 1 6-5-2.5-5 2.5 1-6-4-4 5.5-1L10 1z"/></svg>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.5 5.5L18 7.5l-4 4 1 6-5-2.5-5 2.5 1-6-4-4 5.5-1L10 1z"/></svg>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.5 5.5L18 7.5l-4 4 1 6-5-2.5-5 2.5 1-6-4-4 5.5-1L10 1z"/></svg>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.5 5.5L18 7.5l-4 4 1 6-5-2.5-5 2.5 1-6-4-4 5.5-1L10 1z"/></svg>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.5 5.5L18 7.5l-4 4 1 6-5-2.5-5 2.5 1-6-4-4 5.5-1L10 1z"/></svg>
+          </div>
+          <blockquote class="testimonial-card__quote">
+            "The software informs in advance which patient's insurance is maxed so I can call them at least 48 hours ahead to inform them."
+          </blockquote>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">S</div>
+            <div>
+              <span class="testimonial-card__name">Sarah</span>
+              <span class="testimonial-card__role">Front Desk</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card" data-animate="fade-up" data-delay="200">
+          <div class="testimonial-card__stars">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.5 5.5L18 7.5l-4 4 1 6-5-2.5-5 2.5 1-6-4-4 5.5-1L10 1z"/></svg>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.5 5.5L18 7.5l-4 4 1 6-5-2.5-5 2.5 1-6-4-4 5.5-1L10 1z"/></svg>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.5 5.5L18 7.5l-4 4 1 6-5-2.5-5 2.5 1-6-4-4 5.5-1L10 1z"/></svg>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.5 5.5L18 7.5l-4 4 1 6-5-2.5-5 2.5 1-6-4-4 5.5-1L10 1z"/></svg>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.5 5.5L18 7.5l-4 4 1 6-5-2.5-5 2.5 1-6-4-4 5.5-1L10 1z"/></svg>
+          </div>
+          <blockquote class="testimonial-card__quote">
+            "I view my daily production everyday. Knowing how I do daily helps me direct the direction of my goal. I like it when it goes up."
+          </blockquote>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">S</div>
+            <div>
+              <span class="testimonial-card__name">Steven</span>
+              <span class="testimonial-card__role">Hygienist</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== HOW IT WORKS ===================== -->
+  <section class="process section" id="process">
+    <div class="container">
+      <div class="section__header" data-animate="fade-up">
+        <span class="section__label">How It Works</span>
+        <h2 class="section__title">Get Started in Three Simple Steps</h2>
+      </div>
+      <div class="process__grid">
+        <div class="process__step" data-animate="fade-up" data-delay="0">
+          <div class="process__step-number">1</div>
+          <div class="process__step-line"></div>
+          <h3>Free Consultation</h3>
+          <p>Schedule a 30-minute virtual consultation with our team to discuss your practice's needs and challenges.</p>
+        </div>
+        <div class="process__step" data-animate="fade-up" data-delay="150">
+          <div class="process__step-number">2</div>
+          <div class="process__step-line"></div>
+          <h3>Custom Integration</h3>
+          <p>We integrate our AI-powered platform with your existing practice management software — seamlessly.</p>
+        </div>
+        <div class="process__step" data-animate="fade-up" data-delay="300">
+          <div class="process__step-number">3</div>
+          <div class="process__step-line"></div>
+          <h3>Watch Growth Happen</h3>
+          <p>Track your results in real-time with KPI dashboards as your revenue grows and overhead drops.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CTA / CONTACT ===================== -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="contact__grid">
+        <div class="contact__info" data-animate="fade-right">
+          <span class="section__label">Get in Touch</span>
+          <h2 class="section__title">Ready for Growth?</h2>
+          <p class="contact__description">Schedule a free 30-minute virtual consultation with our team. Let's explore how AI can transform your dental practice.</p>
+
+          <div class="contact__details">
+            <div class="contact__detail">
+              <div class="contact__detail-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div>
+                <span class="contact__detail-label">Email</span>
+                <a href="mailto:info@lifeseedtech.com" class="contact__detail-value">info@lifeseedtech.com</a>
+              </div>
+            </div>
+            <div class="contact__detail">
+              <div class="contact__detail-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div>
+                <span class="contact__detail-label">Phone</span>
+                <a href="tel:+12064276213" class="contact__detail-value">(206) 427-6213</a>
+              </div>
+            </div>
+            <div class="contact__detail">
+              <div class="contact__detail-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/><path d="M12 6v6l4 2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              </div>
+              <div>
+                <span class="contact__detail-label">Consultation</span>
+                <span class="contact__detail-value">30 min · Virtual · Free</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact__form-wrapper" data-animate="fade-left">
+          <form class="contact__form" id="contact-form">
+            <h3 class="contact__form-title">Book Your Free Consultation</h3>
+            <div class="form__group">
+              <label for="name" class="form__label">Full Name</label>
+              <input type="text" id="name" name="name" class="form__input" placeholder="Dr. Jane Smith" required>
+            </div>
+            <div class="form__row">
+              <div class="form__group">
+                <label for="email" class="form__label">Email</label>
+                <input type="email" id="email" name="email" class="form__input" placeholder="jane@practice.com" required>
+              </div>
+              <div class="form__group">
+                <label for="phone" class="form__label">Phone</label>
+                <input type="tel" id="phone" name="phone" class="form__input" placeholder="(555) 123-4567" required>
+              </div>
+            </div>
+            <div class="form__group">
+              <label for="practice-type" class="form__label">Practice Type</label>
+              <select id="practice-type" name="practice-type" class="form__input form__select" required>
+                <option value="" disabled selected>Select your practice type</option>
+                <option value="solo">Solo Practice</option>
+                <option value="group">Group Practice</option>
+                <option value="dso">DSO / Multi-location</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="form__group">
+              <label for="message" class="form__label">Additional Information</label>
+              <textarea id="message" name="message" class="form__input form__textarea" placeholder="Tell us about your practice and goals..." rows="4"></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--lg btn--full">
+              Schedule Consultation
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4 10h12m0 0l-4-4m4 4l-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <p class="form__note">Free 30-minute consultation · No commitment required</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="#" class="nav__logo">
+            <span class="logo-icon">
+              <svg width="28" height="28" viewBox="0 0 32 32" fill="none">
+                <circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="2"/>
+                <path d="M16 6C16 6 10 12 10 18C10 21.3 12.7 24 16 24C19.3 24 22 21.3 22 18C22 12 16 6 16 6Z" fill="currentColor" opacity="0.2" stroke="currentColor" stroke-width="1.5"/>
+                <line x1="16" y1="14" x2="16" y2="22" stroke="currentColor" stroke-width="1.5"/>
+                <line x1="13" y1="17" x2="16" y2="14" stroke="currentColor" stroke-width="1.5"/>
+                <line x1="19" y1="17" x2="16" y2="14" stroke="currentColor" stroke-width="1.5"/>
+              </svg>
+            </span>
+            <span class="logo-text">Life Seed</span>
+          </a>
+          <p class="footer__tagline">A data tech company that helps dental clients leverage human-centered design to innovate experiences and services.</p>
+        </div>
+
+        <div class="footer__links">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#case-studies">Case Studies</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__links">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">Insurance Billing</a></li>
+            <li><a href="#services">Patient Billing</a></li>
+            <li><a href="#services">AI Treatment Estimator</a></li>
+            <li><a href="#services">Insurance Verification</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__newsletter">
+          <h4>Stay Updated</h4>
+          <p>Subscribe to our monthly newsletter for tips and insights on boosting your practice.</p>
+          <form class="footer__newsletter-form">
+            <input type="email" placeholder="Enter your email" class="footer__newsletter-input" required>
+            <button type="submit" class="btn btn--primary">Subscribe</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>&copy; 2026 Life Seed. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
